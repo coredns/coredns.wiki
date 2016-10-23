@@ -5,3 +5,7 @@ In progress release notes for CoreDNS 003
 ## Middleware
 
 * *proxy*: allow local `/etc/resolv.conf` to be used in the configuration.
+* *metrics*: add tests and normalize some of the metrics. Removed the axfr size metrics. 
+  Also properly log and attribute REFUSED queries.
+* *cache*: removed the cache hits/miss metrics, added size and capacity of the cache.
+* *dnssec*: metrics were unused, hooked them up: size and capacity of the signature cache
