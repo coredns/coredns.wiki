@@ -1,7 +1,3 @@
-## Development Quick Start
-
-
-
 ## Windows
 
 1.  Make sure that you have your [GOPATH set up](http://www.wadewegner.com/2014/12/easy-go-programming-setup-for-windows/)
