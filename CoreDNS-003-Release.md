@@ -10,7 +10,7 @@ This release has all the features need to replace kube-dns in Kubernetes with on
 * *proxy*: allow  `/etc/resolv.conf` to be used in the configuration.
 * *metrics*: add tests and normalize some of the metrics. Removed the AXFR size metrics. 
   Also properly log and attribute REFUSED queries.
-* *cache*: Added size and capacity of the cache (for both `denial` and `success` cache types).
+* *cache*: Added size and capacity of the cache (for both `denial` and `success` cache types). Don't cache meta data records and zone transfers.
 * *dnssec*: metrics were unused, hooked them up: export size and capacity of the signature cache.
 * *loadbalance*: balance MX records as well.
 * *file*: fix data race in reload process and also reload a zone when it is `mv`ed (newly created) into place.
