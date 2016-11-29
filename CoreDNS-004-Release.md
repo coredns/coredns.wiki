@@ -2,7 +2,8 @@
 
 # Middleware
 
-* *file/auto*: resolve external CNAME when an upstream (new option) is specifed
-* *file/auto*: allow port numbers for transfer from/to to be specified
-* *auto*: close files and don't lead file descriptors
+* *file|auto*: resolve external CNAME when an upstream (new option) is specified.
+* *file|auto*: allow port numbers for transfer from/to to be specified.
+* *auto*: close files and don't leak file descriptors
 * *httpproxy*: new middleware that proxies to <https://dns.google.com> and resolves your requests over an encrypted connection.
+* *metrics*: `reponse_size_bytes` and `request_size_bytes` export the actual length of the packet, not the advertised bufsize.
