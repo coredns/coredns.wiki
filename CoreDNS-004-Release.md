@@ -7,3 +7,4 @@
 * *auto*: close files and don't leak file descriptors
 * *httpproxy*: new middleware that proxies to <https://dns.google.com> and resolves your requests over an encrypted connection.
 * *metrics*: `reponse_size_bytes` and `request_size_bytes` export the actual length of the packet, not the advertised bufsize.
+* *log*: `{size}` is now the length in bytes of the request, `{rsize}` for the reply. Default logging is changed to show both.
