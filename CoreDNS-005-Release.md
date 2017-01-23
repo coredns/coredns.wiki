@@ -8,5 +8,5 @@
 * *proxy*: fix a bug when a connection hangs and never gets release (#467)
 * *proxy*: make it more generic and fold *httpproxy* into it. TODO: explain usage.
 * *trace*: implements OpenTracing-based tracing using Zipkin
-* *kubernetes*: Now implements the full [Kubernetes DNS Specification](https://github.com/kubernetes/dns/blob/master/docs/specification.md)
+* *kubernetes*: Now implements the full [Kubernetes DNS Specification](https://github.com/kubernetes/dns/blob/master/docs/specification.md), including regular and headless services, endpoint hostnames, A, SRV, and PTR records.
 * *kubernetes*: Implements the `pod` type for requests in both a Kube-DNS compatible mode (`insecure`) and a mode which validates that the IP in question belongs to a pod in the specified namespace (`verified`)
