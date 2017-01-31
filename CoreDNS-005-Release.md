@@ -1,6 +1,6 @@
 # Core
 
-...
+* A way to configure (external) middleware, edit `middleware.cfg` and do a `go gen && go build` and your middleware has been added. Soon it will be possible to disable core middleware.
 
 # Middleware
 
