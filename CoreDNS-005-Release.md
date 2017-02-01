@@ -10,3 +10,4 @@
 * *trace*: implements OpenTracing-based tracing using Zipkin
 * *kubernetes*: Now implements the full [Kubernetes DNS Specification](https://github.com/kubernetes/dns/blob/master/docs/specification.md), including regular and headless services, endpoint hostnames, A, SRV, and PTR records.
 * *kubernetes*: Implements the `pod` type for requests in both a Kube-DNS compatible mode (`insecure`) and a mode which validates that the IP in question belongs to a pod in the specified namespace (`verified`)
+* *kubernetes*: Simplified the configuration of reverse zones. Instead of listing the zones in the zone list, you can just add a list of CIDRs using the `cidrs` option.
