@@ -12,3 +12,4 @@
 * *kubernetes*: Implements the `pod` type for requests in both a Kube-DNS compatible mode (`insecure`) and a mode which validates that the IP in question belongs to a pod in the specified namespace (`verified`)
 * *kubernetes*: Simplified the configuration of reverse zones. Instead of listing the zones in the zone list, you can just add a list of CIDRs using the `cidrs` option.
 * *rewrite*: allow rewriting more bits of the incoming packet. This required some backward *incompatible* changes, e.g. a new **FIELD** keyword is now required. See the rewrite README.md for details.
+* *reverse*: a new middleware that allows CoreDNS to respond dynamicly to an PTR request and the related A/AAAA request.
