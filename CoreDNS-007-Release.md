@@ -7,3 +7,5 @@ Move repos...
 
 
 # Middleware
+
+* `rewrite` now allows you to add or modify EDNS0 local or NSID options. The framework is in place to add additional EDNS0 types in the future.
