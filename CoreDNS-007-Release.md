@@ -6,12 +6,14 @@ We have a new logo!
 
 * `ServeDNS` is extended to take a context. This allows (for instance) tracing to start at an earlier entrypoint.
 * gRPC and TLS are made first class citizens. See ...
+   * Allows us to delete <https://github.com/coredns/grpc> as all this functionality is now included in CoreDNS itself.
+* Zipkin tracing can be enabled for all middleware.
 
 
 # Middleware
 
 * *rewrite* now allows you to add or modify EDNS0 local or NSID options. The framework is in place to add additional EDNS0 types in the future.
-* *etcd* when no upstreams are defined don't default to using 8.8.8.8/8.8.4.4; just do not resolve external names.
+* *etcd* when no upstreams are defined won't default to using 8.8.8.8/8.8.4.4; it just does not resolve external names in that case.
 * *erratic* now can also delay queries.
-* *metrics* will happily start as many listeners as you want (if you really need that).
+* *metrics* will happily start as many (different) listeners as you want (if you really need that).
 * *startup* and *shutdown* allow for command to be run during startup or shutdown. These directly use the code from Caddy, see [Caddy's docs](https://caddyserver.com/docs/startup).
