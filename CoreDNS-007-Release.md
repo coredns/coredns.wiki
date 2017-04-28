@@ -1,6 +1,6 @@
 CoreDNS is accepted as an inception project by the [CNCF](https://cncf.io)!
 We moved repos: https://github.com/coredns is the main overarching repo.
-We have a new logo!
+We have a new logo! We discussion a website redesign for <https://coredns.io>.
 
 # Core
 
