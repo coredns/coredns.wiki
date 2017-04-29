@@ -5,7 +5,7 @@ We have a new logo! We are discussing a website redesign for <https://coredns.io
 # Core
 
 * `ServeDNS` is extended to take a context. This allows (for instance) tracing to start at an earlier entrypoint.
-* gRPC and TLS are made first class citizens. See [the zone specification](https://github.com/coredns/coredns/blob/master/README.md#zone-specification) on how to use it. TL;DR using `grpc://` makes the server talk gRPC. The `tls` directive is used to specify TLS certifcates/
+* gRPC and TLS are made first class citizens. See [the zone specification](https://github.com/coredns/coredns/blob/master/README.md#zone-specification) on how to use it. TL;DR using `grpc://` makes the server talk gRPC. The `tls` directive is used to specify TLS certificates.
 * Zipkin tracing can be enabled for all middleware.
 
 
