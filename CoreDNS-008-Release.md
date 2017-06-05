@@ -1,8 +1,12 @@
 Planning for release 008 some time in the first half of June.
 
+Various bugfixes and cleanups.
+
+See the [008 milestone](https://github.com/coredns/coredns/issues?q=is%3Aissue+milestone%3A008+is%3Aclosed)
+
 # Core
 
-* 
+* No changes.
 
 
 # Middleware
