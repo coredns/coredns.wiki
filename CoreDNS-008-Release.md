@@ -15,4 +15,4 @@ Planning for release 008 some time in the first half of June.
 * *file* now supports DNAME [RFC 6672](https://tools.ietf.org/html/rfc6672)
 * *file* don't reload a zone when the SOA's serial hasn't changed.
 * *secondary* now behaves properly if queried before the zone has been transferred
-* *log,errors* output everything to *stdout* and let `journald` or `docker` that care of further handling.
+* *log,errors* output everything to *stdout* and let `journald` or `docker` that care of further handling. This is backwards **incompatible** change wrt to the Corefile: `log query.log` will return an error.
