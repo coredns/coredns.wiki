@@ -17,6 +17,6 @@ See the [008 milestone](https://github.com/coredns/coredns/issues?q=is%3Aissue+m
    * Supports `ExternalName` services, which was an oversight in the 1.0.0 version of the [Kubernetes dns spec](https://github.com/kubernetes/dns/blob/master/docs/specification.md)
    * Has had some other bug fixes
 * *file* now supports DNAME [RFC 6672](https://tools.ietf.org/html/rfc6672)
-* *file* don't reload a zone when the SOA's serial hasn't changed.
+* *file*,*auto* don't reload a zone when the SOA's serial hasn't changed.
 * *secondary* now behaves properly if queried before the zone has been transferred
 * *log,errors* output everything to *stdout* and let `journald` or `docker` that care of further handling. This is backwards **incompatible** change wrt to the Corefile: `log query.log` will return an error.
