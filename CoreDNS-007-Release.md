@@ -11,6 +11,11 @@ We have a new logo! We are discussing a website redesign for <https://coredns.io
 
 # Middleware
 
+## New
+* *hosts* allow CoreDNS to read a `/etc/hosts` styled file and generate responses from that.
+
+## Fixes
+
 * *rewrite* now allows you to add or modify EDNS0 local or NSID options. The framework is in place to add additional EDNS0 types in the future.
 * *etcd* when no upstreams are defined won't default to using 8.8.8.8/8.8.4.4; it just does not resolve external names in that case.
 * *erratic* now can also delay queries and send queries with Truncated set.
