@@ -6,7 +6,7 @@ See the [008 milestone](https://github.com/coredns/coredns/issues?q=is%3Aissue+m
 
 # Core
 
-* No changes.
+* `-log` flag was changed into a boolean as all logging will be written to standard output.
 
 
 # Middleware
@@ -22,4 +22,4 @@ See the [008 milestone](https://github.com/coredns/coredns/issues?q=is%3Aissue+m
 * *file* now supports DNAME [RFC 6672](https://tools.ietf.org/html/rfc6672)
 * *file*,*auto* don't reload a zone when the SOA's serial hasn't changed.
 * *secondary* now behaves properly if queried before the zone has been transferred
-* *log,errors* output everything to *stdout* and let `journald` or `docker` that care of further handling. This is backwards **incompatible** change wrt to the Corefile: `log query.log` will return an error.
+* *log,errors* output everything to *stdout* and let `journald` or `docker` (or whatever) that care of further handling. This is backwards **incompatible** change wrt to the Corefile: `log query.log` will return an error.
