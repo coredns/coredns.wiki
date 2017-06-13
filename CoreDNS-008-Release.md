@@ -12,8 +12,8 @@ See the [008 milestone](https://github.com/coredns/coredns/issues?q=is%3Aissue+m
 # Middleware
 
 ## New
-* *hosts* allow CoreDNS to read a `/etc/hosts` styled file and generate responses from that.
-
+* *hosts* allows CoreDNS to read a `/etc/hosts` styled file and generate responses from that.
+* *debug* can disable the `panic/recover` that is enabled by default. Mostly useful for testing/non-prod use cases.
 ## Updates
 
 * *chaos* now returns the correct `version.bind` `TXT` record.
