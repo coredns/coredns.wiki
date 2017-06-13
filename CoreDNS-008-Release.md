@@ -14,6 +14,8 @@ See the [008 milestone](https://github.com/coredns/coredns/issues?q=is%3Aissue+m
 ## New
 * *hosts* allow CoreDNS to read a `/etc/hosts` styled file and generate responses from that.
 
+## Updates
+
 * *chaos* now returns the correct `version.bind` `TXT` record.
 * *kubernetes*
    * Now returns a proper NS record for the cluster domain
