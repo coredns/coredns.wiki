@@ -23,3 +23,5 @@ See the [008 milestone](https://github.com/coredns/coredns/issues?q=is%3Aissue+m
 * *file*,*auto* don't reload a zone when the SOA's serial hasn't changed.
 * *secondary* now behaves properly if queried before the zone has been transferred
 * *log,errors* output everything to *stdout* and let `journald` or `docker` (or whatever) that care of further handling. This is backwards **incompatible** change wrt to the Corefile: `log query.log` will return an error.
+* *cache* got a new cache implementation to be more scalable and  a new `prefetch` option for fetching records before the TTL expires.
+* *proxy* does not use `singleinflight` anymore, removing a potential bottleneck on the single mutex in that implemention; it now forwards *all* queries it get to the upstream nameserver.
