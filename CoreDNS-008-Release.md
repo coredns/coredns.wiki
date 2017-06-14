@@ -22,6 +22,7 @@ See the [008 milestone](https://github.com/coredns/coredns/issues?q=is%3Aissue+m
 * *kubernetes*
    * Now returns a proper NS record for the cluster domain
    * Supports `ExternalName` services, which was an oversight in the 1.0.0 version of the [Kubernetes dns spec](https://github.com/kubernetes/dns/blob/master/docs/specification.md)
+   * Now supports federation records
    * Has had some other bug fixes.
 * *file* now supports DNAME [RFC 6672](https://tools.ietf.org/html/rfc6672)
    * Refuse to load a zone without a SOA record.
