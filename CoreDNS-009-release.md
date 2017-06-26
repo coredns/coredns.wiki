@@ -5,4 +5,5 @@ Bladiebloep the 009 release is here.
 
 # Middleware
 
-* *secondary*: fix functionality and matching of notifies.
+* *secondary*: fix functionality and improve matching of notify queries.
+* *cache*: fix data race.
