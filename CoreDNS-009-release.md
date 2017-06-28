@@ -1,7 +1,8 @@
-Bladiebloep the 009 release is here.
+The 009 release quickly follows 008 and is mostly a bugfix release.
 
 # Core
 
+No changes.
 
 # Middleware
 
