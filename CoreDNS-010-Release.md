@@ -1,8 +1,11 @@
 # Core
 
+No changes.
 
 # Middleware
 
 ## New
+
+* *dnstap* is a new middleware that allows you to get dnstap information from CoreDNS.
 
 ## Updates
