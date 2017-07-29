@@ -1,3 +1,4 @@
 Welcome to the coredns wiki!
 
-* [[Development Quick Start|Development-Quick-Start]]
+* We're mostly using this to prepare release notes.
+* All other documentation (including release notes) can be found at https://coredns.io
