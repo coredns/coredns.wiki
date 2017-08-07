@@ -2,7 +2,8 @@
 
 * Switched to semver and made this our 1.0.0 release!
 * Stop vendoring "github.com/miekg/dns" and "golang.org/x/net/context". This enables external middleware to compile without tripping over vendored types that mismatch.
-* Allow an easy way to specify reverse zones in the Corefile, just use (e.g) `10.0.0.0/24` as the zone name.
+* Allow an easy way to specify reverse zones in the Corefile, just use (e.g) `10.0.0.0/24` as the zone name,
+  CoreDNS tranlates this to 0.0.10.in-addr.arpa.
  
 # Middleware
 
