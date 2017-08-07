@@ -10,3 +10,5 @@
 
 
 ## Updates
+
+* *log* adds an `>rflags` replacer that shows the flags from the response - this has been enabled by default.
