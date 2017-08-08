@@ -13,3 +13,4 @@
 ## Updates
 
 * *log* adds an `>rflags` replacer that shows the flags from the response - this has been enabled by default.
+* *kubernetes* deprecates (but allow its use of) `cidr`; use the reverse syntax in the Corefile.
