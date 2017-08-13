@@ -1,16 +1,23 @@
 # Core
 
 * Switched to semver and made this our 1.0.0 release!
-* Stop vendoring "github.com/miekg/dns" and "golang.org/x/net/context". This enables external middleware to compile without tripping over vendored types that mismatch.
+   * This release has **backwards incompatible changes***! Our [deprecation policy](https://localhost) will now go into effect.
+* Stop vendoring `github.com/miekg/dns` and `golang.org/x/net/context`. This enables external middleware to compile without tripping over vendored types that mismatch.
 * Allow an easy way to specify reverse zones in the Corefile, just use (e.g) `10.0.0.0/24` as the zone name,
-  CoreDNS tranlates this to 0.0.10.in-addr.arpa.
+  CoreDNS tranlates this to 0.0.10.in-addr.arpa. This is only done when the netmask is a multiple of 8.
+* Bug and stability fixes.
  
 # Middleware
 
 ## New
 
+* *federation*: enables federation in kubernetes
+* *autopath*: enables autopath-ing. Can be used standalone, but its main use is with kubernetes.
 
 ## Updates
 
 * *log* adds an `>rflags` replacer that shows the flags from the response - this has been enabled by default.
-* *kubernetes* deprecates (but allow its use of) `cidr`; use the reverse syntax in the Corefile.
+* *kubernetes* deprecates:
+   * `cidr`: use the reverse syntax in the Corefile
+   * `federation`: use the new *federation* middleware
+   * `autopath`: use the new *autopath* middleware
