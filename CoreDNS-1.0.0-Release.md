@@ -21,3 +21,4 @@
    * `cidr`: use the reverse syntax in the Corefile
    * `federation`: use the new *federation* middleware
    * `autopath`: use the new *autopath* middleware
+* *etcd* add `fallthrough`. This brings the *etcd* middleware inline with the other middleware if you want to fallthrough to other ones; you must specify the `fallthrough` keyword.
