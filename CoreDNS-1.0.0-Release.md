@@ -9,9 +9,11 @@
  
 # Middleware
 
+Make *kubernetes*, *file*, *secondary*, *hosts*, *erratic* and *metrics* fail on unknown properties in the Corefile.
+
 ## New
 
-* *federation*: enables federation in kubernetes
+* *federation*: enables federation via kubernetes.
 * *autopath*: enables autopath-ing. Can be used standalone, but its main use is with kubernetes.
 
 ## Updates
