@@ -2,6 +2,8 @@
 
 * Switched to semver and made this our 1.0.0 release!
    * This release has **backwards incompatible changes***! Our [deprecation policy](https://localhost) will now go into effect.
+   * *autopath* is now a middleware and has less options.
+   * *federation* is now a middleware.
 * Stop vendoring `github.com/miekg/dns` and `golang.org/x/net/context`. This enables external middleware to compile without tripping over vendored types that mismatch.
 * Allow an easy way to specify reverse zones in the Corefile, just use (e.g) `10.0.0.0/24` as the zone name,
   CoreDNS tranlates this to 0.0.10.in-addr.arpa. This is only done when the netmask is a multiple of 8.
@@ -9,7 +11,7 @@
  
 # Middleware
 
-Make *kubernetes*, *file*, *secondary*, *hosts*, *erratic* and *metrics* fail on unknown properties in the Corefile.
+Make *kubernetes*, *file*, *secondary*, *hosts*, *erratic* and *metrics* now fail on unknown properties in the Corefile.
 
 ## New
 
