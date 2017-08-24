@@ -26,3 +26,5 @@ Make *kubernetes*, *file*, *secondary*, *hosts*, *erratic* and *metrics* now fai
    * `federation`: use the new *federation* middleware
    * `autopath`: use the new *autopath* middleware
 * *etcd* add `fallthrough`. This brings the *etcd* middleware inline with the other middleware if you want to fallthrough to other ones; you must specify the `fallthrough` keyword.
+* *rewrite*: allow for *dynamic* properties to be used, like client IP address in rewrite rules, i.e.
+`rewrite edns0 local set 0xffee {client_ip}`
