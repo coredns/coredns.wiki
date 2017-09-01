@@ -26,7 +26,19 @@ Make *kubernetes*, *file*, *secondary*, *hosts*, *erratic* and *metrics* now fai
    * `federation`: use the new *federation* middleware
    * `autopath`: use the new *autopath* middleware
 * *kubernetes*: add TTL option allowing to set minimal TTL for responses.
-* *etcd* add `fallthrough`. This brings the *etcd* middleware inline with the other middleware if you want to fallthrough to other ones; you must specify the `fallthrough` keyword.
+* *etcd* add `fallthrough`. This brings the *etcd* middleware inline with the other middleware if you want to fallthrough to other ones; you must specify the `fallthrough` keyword. For example, if you want to resolve external names in addition to local ones in a docker cluster, Corefile may look like this:
+```
+    .:53 {
+     etcd local.site {
+            fallthrough
+            path /coredns
+            endpoint http://127.0.0.1:2379
+            upstream 208.67.222.222:53
+        }
+        bind 172.17.0.1
+        proxy . 208.67.222.222:53
+    }
+```
 * *rewrite*: allow for *dynamic* properties to be used, like client IP address in rewrite rules, i.e.
 `rewrite edns0 local set 0xffee {client_ip}`
 * *dnstap* now reports messages proxied by *proxy*, and support remote IP endpoints by specifying `tcp://`.
