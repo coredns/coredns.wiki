@@ -1,7 +1,7 @@
 # Core
 
 * Switched to semver and made this our 1.0.0 release!
-   * This release has **backwards incompatible changes**! Our [deprecation policy](https://localhost) will now go into effect.
+   * This release has **backwards incompatible changes**!
    * *autopath* is now a middleware and has less options.
    * *federation* is now a middleware.
 * Stop vendoring `github.com/miekg/dns` and `golang.org/x/net/context`. This enables external middleware to compile without tripping over vendored types that mismatch.
@@ -29,3 +29,6 @@ Make *kubernetes*, *file*, *secondary*, *hosts*, *erratic* and *metrics* now fai
 * *etcd* add `fallthrough`. This brings the *etcd* middleware inline with the other middleware if you want to fallthrough to other ones; you must specify the `fallthrough` keyword.
 * *rewrite*: allow for *dynamic* properties to be used, like client IP address in rewrite rules, i.e.
 `rewrite edns0 local set 0xffee {client_ip}`
+* *dnstap* ??
+* *dnssec* now warns if keys can't be used to sign the configured zones.
+* *health* now allows for per middleware health status; no middleware makes use of this yet, though.
