@@ -1,7 +1,7 @@
 # Core
 
 * Switched to semver and made this our 1.0.0 release!
-   * This release has **backwards incompatible changes***! Our [deprecation policy](https://localhost) will now go into effect.
+   * This release has **backwards incompatible changes**! Our [deprecation policy](https://localhost) will now go into effect.
    * *autopath* is now a middleware and has less options.
    * *federation* is now a middleware.
 * Stop vendoring `github.com/miekg/dns` and `golang.org/x/net/context`. This enables external middleware to compile without tripping over vendored types that mismatch.
