@@ -29,7 +29,7 @@ Make *kubernetes*, *file*, *secondary*, *hosts*, *erratic* and *metrics* now fai
 * *etcd* add `fallthrough`. This brings the *etcd* middleware inline with the other middleware if you want to fallthrough to other ones; you must specify the `fallthrough` keyword. For example, if you want to resolve external names in addition to local ones in a docker cluster, Corefile may look like this:
 ```
     .:53 {
-     etcd local.site {
+        etcd local.site {
             fallthrough
             path /coredns
             endpoint http://127.0.0.1:2379
