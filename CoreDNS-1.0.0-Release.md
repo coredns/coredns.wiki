@@ -29,6 +29,6 @@ Make *kubernetes*, *file*, *secondary*, *hosts*, *erratic* and *metrics* now fai
 * *etcd* add `fallthrough`. This brings the *etcd* middleware inline with the other middleware if you want to fallthrough to other ones; you must specify the `fallthrough` keyword.
 * *rewrite*: allow for *dynamic* properties to be used, like client IP address in rewrite rules, i.e.
 `rewrite edns0 local set 0xffee {client_ip}`
-* *dnstap* ??
+* *dnstap* now reports messages proxied by *proxy*, and support remote IP endpoints by specifying `tcp://`.
 * *dnssec* now warns if keys can't be used to sign the configured zones.
 * *health* now allows for per middleware health status; no middleware makes use of this yet, though.
