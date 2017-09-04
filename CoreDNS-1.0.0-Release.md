@@ -25,7 +25,9 @@ Make *kubernetes*, *file*, *secondary*, *hosts*, *erratic* and *metrics* now fai
    * `cidr`: use the reverse syntax in the Corefile
    * `federation`: use the new *federation* middleware
    * `autopath`: use the new *autopath* middleware
-* *kubernetes*: add TTL option allowing to set minimal TTL for responses.
+* *kubernetes*:
+   * add TTL option allowing to set minimal TTL for responses.
+   * Multiple k8s API endpoints could be specified, separated by `","`s, e.g. `endpoint http://k8s-endpoint1:8080,http://k8s-endpoint2:8080`. CoreDNS will automatically perform a healthcheck and proxy to the healthy k8s API endpoint.
 * *etcd* adds `fallthrough`. This brings the *etcd* middleware inline with the other middleware if you want to fallthrough to other ones; you **must** specify the `fallthrough` keyword. For example, if you want to resolve external names in addition to local ones in a docker cluster, Corefile may look like this:
 ```
     .:53 {
