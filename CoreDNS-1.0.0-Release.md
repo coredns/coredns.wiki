@@ -28,22 +28,9 @@ Make *kubernetes*, *file*, *secondary*, *hosts*, *erratic* and *metrics* now fai
 * *kubernetes*:
    * add TTL option allowing to set minimal TTL for responses.
    * Multiple k8s API endpoints could be specified, separated by `","`s, e.g. `endpoint http://k8s-endpoint1:8080,http://k8s-endpoint2:8080`. CoreDNS will automatically perform a healthcheck and proxy to the healthy k8s API endpoint.
-* *etcd* adds `fallthrough`. This brings the *etcd* middleware inline with the other middleware if you want to fallthrough to other ones; you **must** specify the `fallthrough` keyword. For example, if you want to resolve external names in addition to local ones in a docker cluster, Corefile may look like this:
-```
-    .:53 {
-        etcd local.site {
-            fallthrough
-            path /coredns
-            endpoint http://127.0.0.1:2379
-            upstream 208.67.222.222:53
-        }
-        bind 172.17.0.1
-        proxy . 208.67.222.222:53
-    }
-```
 * *rewrite*: allow for *dynamic* properties to be used, like client IP address in rewrite rules, i.e.
 `rewrite edns0 local set 0xffee {client_ip}`
 * *dnstap* now reports messages proxied by *proxy*, and support remote IP endpoints by specifying `tcp://`.
 * *dnssec* now warns if keys can't be used to sign the configured zones.
 * *health* now allows for per middleware health status; no middleware makes use of this yet, though.
-* *fix*: srv requests for kubernetes middleware [#823](https://github.com/coredns/coredns/pull/823) (test coverage [#1010](https://github.com/coredns/coredns/pull/1010))
+* *kubernetes*: SRV requests for kubernetes middleware [#823](https://github.com/coredns/coredns/pull/823) (test coverage [#1010](https://github.com/coredns/coredns/pull/1010)) TODO(miek): need concise line what was fixed here
