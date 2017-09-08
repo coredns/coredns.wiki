@@ -1,9 +1,6 @@
 # Core
 
-* Switched to semver and made this our 1.0.0 release!
-   * This release has **backwards incompatible changes**!
-   * *autopath* is now a middleware and has less options.
-   * *federation* is now a middleware.
+**This release has **backwards incompatible changes** for the *kubernetes* middleware
 * Stop vendoring `github.com/miekg/dns` and `golang.org/x/net/context`. This enables external middleware to compile without tripping over vendored types that mismatch.
 * Allow an easy way to specify reverse zones in the Corefile, just use (e.g) `10.0.0.0/24` as the zone name,
   CoreDNS tranlates this to 0.0.10.in-addr.arpa. This is only done when the netmask is a multiple of 8 and for both IPv4 and IPv6.
@@ -33,4 +30,3 @@ Make *kubernetes*, *file*, *secondary*, *hosts*, *erratic* and *metrics* now fai
 * *dnstap* now reports messages proxied by *proxy*, and support remote IP endpoints by specifying `tcp://`.
 * *dnssec* now warns if keys can't be used to sign the configured zones.
 * *health* now allows for per middleware health status; no middleware makes use of this yet, though.
-* *kubernetes*: SRV requests for kubernetes middleware [#823](https://github.com/coredns/coredns/pull/823) (test coverage [#1010](https://github.com/coredns/coredns/pull/1010)) TODO(miek): need concise line what was fixed here
