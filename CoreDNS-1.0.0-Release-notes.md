@@ -1,7 +1,11 @@
 
 # Core
 
-* Rename `middleware.Middleware` to `plugin.Plugin`. This is backwards incompatible for external middleware.
+* Rename `middleware.Middleware` to `plugin.Plugin`. This is backwards incompatible for external middleware, but you can update your middleware by just replacing `Middleware` with `Plugin`:
+   ~~~
+   sed 's/Middleware/Plugin/'g -i *.go
+   sed 's/middleware/plugin/'g -i *.go    
+   ~~~
 
 # Middleware
 
