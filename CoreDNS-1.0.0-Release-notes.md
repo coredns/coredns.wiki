@@ -9,4 +9,6 @@
 
 # Middleware
 
-* *etcd* drops debug queries in lieu of providing AXFR for debugging.  
+* *etcd* drops debug queries in lieu of providing AXFR for debugging.
+* *hosts* gets inline host definitions (not merged yet)
+* *auto*, *file*: automatically reload after changes on disk now polls every minute (not merged yet)
