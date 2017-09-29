@@ -6,7 +6,7 @@
    sed 's/middleware/plugin/'g -i *.go    
    ~~~
 
-# Middleware
+# Plugin
 
 * *etcd* drops debug queries in lieu of providing AXFR for debugging.
 * *hosts* gets inline host definitions that add or overwrite those from /etc/hosts.
