@@ -12,3 +12,4 @@
 * *hosts* gets inline host definitions that add or overwrite those from /etc/hosts.
 * *auto*, *file* now automatically reload after changes on disk now polls every minute.
 * *rewrite* can chain rules and perform multiple changes on a message.
+* *kubernetes* uses now `protobuf` protocol to communicate with kubernetes api
