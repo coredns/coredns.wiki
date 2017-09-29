@@ -13,3 +13,4 @@
 * *auto*, *file* now automatically reload after changes on disk now polls every minute.
 * *rewrite* can chain rules and perform multiple changes on a message.
 * *kubernetes* uses `protobuf` protocol to communicate with kubernetes api
+* *dnstap* plugin has several fixes, including now sending tap messages out-of-band
