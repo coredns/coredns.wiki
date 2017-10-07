@@ -15,9 +15,9 @@ From now on we'll use the term *plugin*.
 * *auto*, *file* automatically reloads after changes on disk now polls every minute (inotify wasn't working).
 * *rewrite* can chain rules and perform multiple changes on a message.
 * *kubernetes* uses `protobuf` protocol to communicate with kubernetes api.
-* *dnstap* saw several fixes, including now sending tap messages out-of-band.
+* *dnstap* saw several fixes, including sending tap messages out-of-band.
 * *cache* apply configured TTL to first answer returned.
-   * don't cache TTL=0 messages.
+   * Don't cache TTL=0 messages.
 * *proxy* smaller timeouts and the health check GET was given a timeout.
-  * add a counter metrics
-  * change the 'from' label to 'to' so we count/duration per upstream.
+  * Add a request counter metrics.
+  * Change the 'from' label to 'to' so we count/duration per upstream.
