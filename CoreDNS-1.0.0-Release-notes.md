@@ -1,6 +1,6 @@
 # Core
 
-* We've renamed `middleware.Middleware` to `plugin.Plugin`. This is backwards incompatible for external middleware, but you can update your middleware by just replacing `[Mm]iddleware` with `[Pp]lugin`:
+* We've renamed `middleware.Middleware` to `plugin.Plugin`. This is backwards incompatible for external ~~middleware~~plugins, but you can update your plugin by just replacing `[Mm]iddleware` with `[Pp]lugin`:
    ~~~
    sed 's/Middleware/Plugin/'g -i *.go
    sed 's/middleware/plugin/'g -i *.go    
