@@ -7,6 +7,7 @@
    ~~~
 From now on we'll use the term *plugin*.
 * Add `Makefile.fuzz` and a number of `fuzz.go` to fuzz plugins.
+* We've sent a proposal to make CoreDNS the default in Kubernetes: https://github.com/kubernetes/community/pull/1100
 
 # Plugins
 
