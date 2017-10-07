@@ -1,16 +1,21 @@
 # Core
 
-* Rename `middleware.Middleware` to `plugin.Plugin`. This is backwards incompatible for external middleware, but you can update your middleware by just replacing `[Mm]iddleware` with `[Pp]lugin`:
+* We've renamed `middleware.Middleware` to `plugin.Plugin`. This is backwards incompatible for external middleware, but you can update your middleware by just replacing `[Mm]iddleware` with `[Pp]lugin`:
    ~~~
    sed 's/Middleware/Plugin/'g -i *.go
    sed 's/middleware/plugin/'g -i *.go    
    ~~~
+From now on we'll use the term *plugin*.
+* Add `Makefile.fuzz` and a number of `fuzz.go` to fuzz plugins.
 
-# Plugin
+# Plugins
 
-* *etcd* drops debug queries in lieu of providing AXFR for debugging.
+* *etcd* drops debug queries.
 * *hosts* gets inline host definitions that add or overwrite those from /etc/hosts.
-* *auto*, *file* now automatically reload after changes on disk now polls every minute.
+* *auto*, *file* automatically reloads after changes on disk now polls every minute (inotify wasn't working).
 * *rewrite* can chain rules and perform multiple changes on a message.
-* *kubernetes* uses `protobuf` protocol to communicate with kubernetes api
-* *dnstap* plugin has several fixes, including now sending tap messages out-of-band
+* *kubernetes* uses `protobuf` protocol to communicate with kubernetes api.
+* *dnstap* saw several fixes, including now sending tap messages out-of-band.
+* *cache* apply configured TTL to first answer returned.
+   * don't cache TTL=0 messages.
+* *proxy* smaller timeouts and the health check GET was given a timeout.
