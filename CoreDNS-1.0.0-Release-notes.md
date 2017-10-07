@@ -19,3 +19,5 @@ From now on we'll use the term *plugin*.
 * *cache* apply configured TTL to first answer returned.
    * don't cache TTL=0 messages.
 * *proxy* smaller timeouts and the health check GET was given a timeout.
+  * add a counter metrics
+  * change the 'from' label to 'to' so we count/duration per upstream.
