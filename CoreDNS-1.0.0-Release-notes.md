@@ -20,3 +20,4 @@ From now on we'll use the term *plugin*.
    * Don't cache TTL=0 messages.
 * *proxy* smaller timeouts and the health check GET was given a timeout.
   * Better metrics: add a request counter metrics and change the 'from' label to 'to' so we count/duration per upstream.
+* *dnssec* sign NODATA responses.
