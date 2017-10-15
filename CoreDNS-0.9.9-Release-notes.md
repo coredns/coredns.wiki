@@ -20,3 +20,10 @@ From now on we'll use the term *plugin* in our documentation and code.
 * *proxy* smaller timeouts and the health check GET was given a timeout.
   * Better metrics: add a request counter metrics and change the 'from' label to 'to' so we count/duration per upstream.
 * *dnssec* now signs NODATA responses.
+
+# External Plugins
+
+Two new external plugins were added:
+
+* *ipecho* parses the IP out of a subdomain and echos it back as an record.
+* *forward* facilitates proxying DNS messages to upstream resolvers
