@@ -9,7 +9,7 @@ From now on we'll use the term *plugin* in our documentation and code.
 * We've sent a proposal to make CoreDNS the default in Kubernetes: https://github.com/kubernetes/community/pull/1100
 
 # Plugins
-* *etcd* drops debug queries.
+* *etcd*'debug queries remove removed.
 * *hosts* gets inline host definitions that add or overwrite those from `/etc/hosts`.
 * *auto*, *file* now poll every minute for on disk changes (inotify wasn't working).
 * *rewrite* can chain rules and perform multiple changes on a message.
