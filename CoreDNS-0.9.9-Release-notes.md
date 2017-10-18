@@ -13,7 +13,8 @@ From now on we'll use the term *plugin* in our documentation and code.
 * *hosts* gets inline host definitions that add or overwrite those from `/etc/hosts`.
 * *auto*, *file* now poll every minute for on disk changes (inotify wasn't working).
 * *rewrite* can chain rules and perform multiple changes on a message.
-* *kubernetes* uses `protobuf`s to communicate with the kubernetes API.
+* *kubernetes* uses `protobuf` to communicate with the kubernetes API.
+* *kubernetes* performance improvements when there are a large number of services
 * *dnstap* saw several fixes, including sending tap messages out-of-band.
 * *cache* apply configured TTL to first answer returned.
    * Don't cache TTL=0 messages.
