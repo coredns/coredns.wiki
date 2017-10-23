@@ -11,6 +11,6 @@ Will behave correctly and ... TODO: example here.
 
 ## Plugins
 
-* *something* does a new thing.
+* *dnssec* will now insert DS records (and sign them) when it signs a delegation response.
 
 ## External Plugins
