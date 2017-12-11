@@ -5,7 +5,7 @@ No changes
 # Plugins
 
 ## New
-* *nsid* plugin was added, this plugin implements RFC 5001, allowing you to unique identify a CoreDNS instance.
+* *nsid* plugin was added, this plugin implements RFC 5001, allowing you to uniquely identify a CoreDNS instance.
 
 Also a bunch of new external plugins were added to coredns.io/explugins.
 
