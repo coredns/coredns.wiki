@@ -1,0 +1,12 @@
+This release can be summerized as "help external plugin developers" as most changes are geared towards exposing CoreDNS functionality to make this as easy as possible.
+
+# Core
+
+Expose the directives list, so that external plugins can be easily added without mucking with CoreDNS code, 
+see the [pull request](https://github.com/coredns/coredns/pull/1315) for some details.
+
+# Plugins
+
+* metrics has a New function to help external plugin developers.
+* *health* plugin now checks all plugins for a `health.Healther` implementation and will export health for those plugins that do. Again helps external plugin developers.
+* *rewrites* gained regular expresion and substring support (https://coredns.io/plugins/rewrite).
