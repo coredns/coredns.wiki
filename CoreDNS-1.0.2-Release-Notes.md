@@ -5,6 +5,8 @@ This release can be summerized as "help external plugin developers" as most chan
 Expose the directives list, so that external plugins can be easily added without mucking with CoreDNS code, 
 see the [pull request](https://github.com/coredns/coredns/pull/1315) for details.
 
+Fix crash when there are no handlers that can actually serve queries, i.e. a Corefile with only *debug* and *pprof* for instance.
+
 # Plugins
 
 * [*metrics*](/plugins/metrics) has a New function to help external plugin developers.
