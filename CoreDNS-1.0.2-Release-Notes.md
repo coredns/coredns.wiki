@@ -1,4 +1,4 @@
-This release can be summerized as "help external plugin developers" as most changes are geared towards exposing CoreDNS functionality to make this as easy as possible. Is also a fairly small release.
+This release can be summarized as "help external plugin developers" as most changes are geared towards exposing CoreDNS functionality to make this as easy as possible. Is also a fairly small release.
 
 # Core
 
