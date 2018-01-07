@@ -1,6 +1,8 @@
 # Core
 
-Manual pages are now generated from the READMEs, you can find them in the man/ directory. A coredns(1) and corefile(5) one where also added.
+Small bugfix release.
+
+Manual pages are now generated from the READMEs, you can find them in the man/ directory. A coredns(1) and corefile(5) where also added.
 
 # Plugins
 
