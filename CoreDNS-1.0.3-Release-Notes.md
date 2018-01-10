@@ -1,6 +1,6 @@
 # Core
 
-Small bugfix release and a new plugin: *template* was addded.
+Small bugfix release and a new plugin: [*template*](https://coredns.io/plugins/template) was addded.
 
 Manual pages are now generated from the READMEs, you can find them in the man/ directory. A coredns(1) and corefile(5) where also added.
 
