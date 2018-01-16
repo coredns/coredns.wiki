@@ -4,7 +4,7 @@ Stuff, release.
 
 ## Core
 
-> Remove section if no updates
+Add ability to *really* compile out the default plugins.
 
 ## Plugins
 
