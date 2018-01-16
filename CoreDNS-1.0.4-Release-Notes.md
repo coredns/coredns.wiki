@@ -8,7 +8,7 @@ Stuff, release.
 
 ## Plugins
 
-A new plugin *route53* was added that enables serving zone data from AWS route53, see the [documentation](https://coredns.io/plugins/route53)
+A new plugin *route53* was added that enables serving zone data from AWS route53, see the [documentation](https://coredns.io/plugins/route53).
 
 * *cache* doesn't apply a 5s minimum TTL anymore. 
 * *dnssec* fixes handing out *expired* signatures after 8 days.
