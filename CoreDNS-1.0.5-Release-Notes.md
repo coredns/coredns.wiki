@@ -13,3 +13,4 @@ Add ability to *really* compile out the default plugins.
 * *dnssec* fixes handing out *expired* signatures after 8 days and properly filters out the qtype in the NSEC bitmap for NXDOMAIN responses.
 * *log* adds message ID `{>id}` to the default logging.
 * *health* has gotten a lameduck option that will nack health, but will keep the server running for a configurable duration
+* *rewrite* can now rewrite answers for `name regex` matches. This prevents DNS clients from ignoring the answers due to a mismatch with the original question.
