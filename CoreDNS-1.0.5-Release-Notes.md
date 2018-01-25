@@ -1,6 +1,5 @@
 
-Stuff, release.
-
+New plugins, bugfixes, polish.
 
 ## Core
 
