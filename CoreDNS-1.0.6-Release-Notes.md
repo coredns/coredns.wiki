@@ -1,6 +1,6 @@
 ## Core
 
-We've moved to a OWNERS file model, where each plugin now has an OWNER
+We've moved to a OWNERS file model, where each plugin now has an OWNERS file listing people involved with this plugin. 
 
 ## Plugins
 
