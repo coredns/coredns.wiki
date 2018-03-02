@@ -11,7 +11,9 @@
 *forward*,
 *hosts*,
 *nsid*,
+*metrics*,
 *kubernetes*,
 *pprof*,
 *reload*,
 *root*.
+* A new plugin was added: *reload*, which watches for changes in your Corefile and then automatically will reload the process.
