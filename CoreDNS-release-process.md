@@ -11,3 +11,4 @@ We try to keep the CoreDNS releases light weight (It is just slapping a number o
 1. Deploy the websites
 1. Tweet about it
 1. Send mail to mailing list
+1. Create issues in coredns/deployment to bring deployment scripts and docs to latest release and update external deployment tools.
