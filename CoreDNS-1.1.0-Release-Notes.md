@@ -1,5 +1,6 @@
 # Core
 
+In CoreDNS 1.0.6 the [*bind*](/plugins/bind) was extended to allow binding to multiple interfaces. This release adds the ability serve the same zone on different interfaces (we used to block this for no good reason).
 
 # Plugins
 
