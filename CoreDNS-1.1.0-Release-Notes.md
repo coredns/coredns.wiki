@@ -33,6 +33,6 @@ In CoreDNS 1.0.6 the [*bind*](/plugins/bind) was extended to allow binding to mu
 *pprof*,
 *reload*,
 *root*.
-* The [*trace*](/plugins/trace) adds support for a Datadog endpoint.
+* [*Trace*](/plugins/trace) adds support for a Datadog endpoint.
 * Some changes went into [*dnstap*](/plugins/dnstap), make it easier to use from other plugins.
 * Small change in the [*log*](/plugin/log) plugin, the log default will now also log the client's port number and IPv6 are printed with brackets: `[::1]`.
