@@ -20,6 +20,7 @@ In CoreDNS 1.0.6 the [*bind*](/plugins/bind) was extended to allow binding to mu
 # Plugins
 
 * The plugins *shutdown* and *startup* where marked deprecated in 1.0.6. This release removes them. You should use [*on*](/explugins/on) instead.
+* A new plugin was added: *reload*, which watches for changes in your Corefile and then automatically will reload the process. This is not yet bullet proof, some plugins can fail to setup during a reload. See the discussion in [issue 1445](https://github.com/coredns/coredns/issues/1455).
 * A number of plugins can only be used once in a server block, but didn't make this explicit. I.e. [*dnssec*](/plugins/dnssec) would silently overwrite earlier config. The following plugins now return an error when used multiple times **in a single Server Block**:
 *cache*,
 *dnssec*,
@@ -32,6 +33,6 @@ In CoreDNS 1.0.6 the [*bind*](/plugins/bind) was extended to allow binding to mu
 *pprof*,
 *reload*,
 *root*.
-* A new plugin was added: *reload*, which watches for changes in your Corefile and then automatically will reload the process. This is not yet bullet proof, some plugins can fail to setup during a reload. See the discussion in [issue 1445](https://github.com/coredns/coredns/issues/1455).
 * The [*trace*](/plugins/trace) adds support for a Datadog endpoint.
-* Some changes went into *dnstap*, make it easier to use from other plugins.
+* Some changes went into [*dnstap*](/plugins/dnstap), make it easier to use from other plugins.
+* Small change in the [*log*](/plugin/log) plugin, the log default will now also log the client's port number and IPv6 are printed with brackets: `[::1]`.
