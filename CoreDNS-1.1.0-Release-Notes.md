@@ -4,7 +4,7 @@ CoreDNS has been promoted to the "Incubating" level in the [CNCF](https://www.cn
 
 Bump the version to 1.1.0, as we deprecate two plugins (*shutdown* and *startup*).
 
-In CoreDNS 1.0.6 the [*bind*](/plugins/bind) was extended to allow binding to multiple interfaces. This release adds the ability serve the same zone on different interfaces (we used to block this for no good reason). I.e. this now works:
+In CoreDNS 1.0.6 the [*bind*](/plugins/bind) plugin was extended to allow binding to multiple interfaces. This release adds the ability serve the same zone on different interfaces (we used to block this for no good reason). I.e. this now works:
 ```
 . {
     bind 127.0.0.1
