@@ -1,8 +1,21 @@
 # Core
 
-Bump the version to 1.1.0, as we deprecate two plugins.
+Bump the version to 1.1.0, as we deprecate two plugins (*shutdown* and *startup*).
 
-In CoreDNS 1.0.6 the [*bind*](/plugins/bind) was extended to allow binding to multiple interfaces. This release adds the ability serve the same zone on different interfaces (we used to block this for no good reason).
+
+
+In CoreDNS 1.0.6 the [*bind*](/plugins/bind) was extended to allow binding to multiple interfaces. This release adds the ability serve the same zone on different interfaces (we used to block this for no good reason). I.e. this now works:
+```
+. {
+    bind 127.0.0.1
+    # ..
+}
+
+. {
+    bind 127.0.0.2
+    # ...
+}
+```
 
 # Plugins
 
@@ -19,4 +32,6 @@ In CoreDNS 1.0.6 the [*bind*](/plugins/bind) was extended to allow binding to mu
 *pprof*,
 *reload*,
 *root*.
-* A new plugin was added: *reload*, which watches for changes in your Corefile and then automatically will reload the process.
+* A new plugin was added: *reload*, which watches for changes in your Corefile and then automatically will reload the process. This is not yet bullet proof, some plugins can fail to setup during a reload. See the discussion in [issue 1445](https://github.com/coredns/coredns/issues/1455).
+* The [*trace*](/plugins/trace) adds support for a Datadog endpoint.
+* Some changes went into *dnstap*, make it easier to use from other plugins.
