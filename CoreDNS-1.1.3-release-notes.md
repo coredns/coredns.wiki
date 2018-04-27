@@ -1,4 +1,6 @@
+# Core
 
+The `-log` flag actually doesn't do anything, so this is a deprecation notice that this flag will be removed in the next release.
 
 # Plugins
 
