@@ -6,6 +6,7 @@ The `-log` flag actually doesn't do anything, so this is a deprecation notice th
 
 * Deprecation notice for the *reverse* plugin.
 * Deprecation notice for the `https_google` protocol in *proxy*.
-* All in-tree plugin serve metrics with a `server` label.
-* [*etcd*](/plugins/etcd) supports A and AAAA record under the zones' apex.
+* All in-tree plugins serve metrics with a `server` label.
+   * *cache* and *dnssec* drop the capacity metrics
+* [*etcd*](/plugins/etcd) supports A and AAAA record under the zone's apex.
 * [*rewrite*](/plugins/rewrite) now handles `continue` in response rewrites.
