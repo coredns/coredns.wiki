@@ -18,3 +18,4 @@ The `-log` flag actually doesn't do anything, so this is a deprecation notice th
 * [*rewrite*](/plugins/rewrite) now handles `continue` in response rewrites.
 * [*forward*](/plugin/forward) clean ups, esp when shutting it down.
 * [*cache*](/plugin/cache) adds some optimization
+* [*kubernetes*](/plugin/kubernetes) adds option to `ignore` services without ready endpoints
