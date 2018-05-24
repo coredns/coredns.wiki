@@ -1,0 +1,3 @@
+Bumping to 1.2.0 because of deprecating:
+
+*  ....
