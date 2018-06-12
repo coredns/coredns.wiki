@@ -9,4 +9,4 @@ etcd will moved to etcd3 only in the next release
 * *google_https* in *proxy*
 * file plugin search for locally hosted cnames, fixes #1864
 * log: always log in seconds not micro, or mille seconds
-
+* plugin/forward: erase expired connections by timer
