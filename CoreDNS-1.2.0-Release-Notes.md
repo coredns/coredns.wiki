@@ -1,12 +1,14 @@
-Bumping to 1.2.0 because of deprecating:
+We have bumped the version to 1.2.0 because we are deprecating:
 
-Docker build uses multistage container builds; and now is just "FROM scratch". All architecture
-have access to TLS cerficates.
+* the *reverse* plugin has been removed.
+* the `google_https` protocol has been removed from the *proxy* plugin.
 
-etcd will moved to etcd3 only in the next release
+The Docker image is now build using a multistage build. This means the final image is based on `scratch` *and* all architectures now have certificates in the image.
 
-*  *reverse plugin*
-* *google_https* in *proxy*
-* file plugin search for locally hosted cnames, fixes #1864
-* log: always log in seconds not micro, or mille seconds
-* plugin/forward: erase expired connections by timer
+This is also a heads up that in the next release the current *etcd* plugin will be replaced by a new plugin that supports etcd3, see this [pull request](https://github.com/coredns/coredns/pull/1702).
+
+# Plugins
+
+* *file* now always queries local zones when trying to find a CNAME target.
+* *log* will now always log in seconds (not micro, or milliseconds).
+* *forward* erases expired connection after some time.
