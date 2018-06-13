@@ -2,6 +2,7 @@ We have bumped the version to 1.2.0 because we are deprecating:
 
 * the *reverse* plugin has been removed.
 * the `google_https` protocol has been removed from the *proxy* plugin.
+* the `-log` command line flag.
 
 The Docker image is now build using a multistage build. This means the final image is based on `scratch` *and* all architectures now have certificates in the image.
 
