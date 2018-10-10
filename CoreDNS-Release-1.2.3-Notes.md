@@ -1,6 +1,7 @@
 # Core
 
 The underlying DNS library has seen multiple updates to improve through put and memory.
+Enable REUSE_PORT on the ports CoreDNS opens on *nix.
 
 # Plugins
 
