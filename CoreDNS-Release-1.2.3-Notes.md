@@ -9,6 +9,7 @@ The underlying DNS library has seen multiple updates to improve through put and 
 * [*cache*](/plugin/cache) add a minttl option to set the minimal TTL for records being cached. The cache key moved to hash/fnv64.
 * [*rewrite*](/plugin/rewrite) can now also rewrite TTLs
 * [*kubernetes*](/plugin/kubernetes) 
-   * uses less memory (hopefully!)
+   * uses less memory (~30% less).
    * doesn't block on startup when connecting to the API server; returns SERVFAIL in the intermediate.
 * [*reload*](/plugin/reload) allows the reload interval to be configured.
+* [*forward*](/plugin/forward) fix a crash when health checking is enabled in some circumstances.
