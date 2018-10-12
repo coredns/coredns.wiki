@@ -6,11 +6,14 @@ Enable REUSE_PORT on the ports CoreDNS opens on *nix.
 # Plugins
 
 * [*federation*](/plugins/federation) return a correct answer (SERVFAIL) ff availability-zone or region labels are missing from a node.
-* [*route53*](/plugins/route53) add ...
+* [*route53*](/plugins/route53)
+    * refactor add-on to support batch querying of Route 53 along with all AWS record types (including `CNAME`).
+    * add support for zones with overlapping domains (split config)
+    * minor improvements (`fallthrough`, `upstream` options, AWS credentials file support)
 * [*cache*](/plugin/cache) add a minttl option to set the minimal TTL for records being cached. The cache key moved to hash/fnv64.
 * [*rewrite*](/plugin/rewrite) can now also rewrite TTLs
 * [*kubernetes*](/plugin/kubernetes) 
-   * uses less memory (~30% less).
-   * doesn't block on startup when connecting to the API server; returns SERVFAIL in the intermediate.
+    * uses less memory (~30% less).
+    * doesn't block on startup when connecting to the API server; returns SERVFAIL in the intermediate.
 * [*reload*](/plugin/reload) allows the reload interval to be configured.
 * [*forward*](/plugin/forward) fix a crash when health checking is enabled in some circumstances.
