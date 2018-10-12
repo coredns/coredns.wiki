@@ -14,6 +14,7 @@ Enable REUSE_PORT on the ports CoreDNS opens on *nix.
 * [*rewrite*](/plugin/rewrite) can now also rewrite TTLs
 * [*kubernetes*](/plugin/kubernetes) 
     * uses less memory (~30% less).
-    * doesn't block on startup when connecting to the API server; returns SERVFAIL in the intermediate.
+    * doesn't block on startup when connecting to the API server; returns SERVFAIL in the mean time.
+    * support for using a `kubeconfig` file, including various auth providers (Azure not supported due to a compilation issue with that code).
 * [*reload*](/plugin/reload) allows the reload interval to be configured.
 * [*forward*](/plugin/forward) fix a crash when health checking is enabled in some circumstances.
