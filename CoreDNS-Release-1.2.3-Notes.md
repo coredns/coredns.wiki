@@ -1,11 +1,12 @@
 # Core
 
-The underlying DNS library has seen multiple updates to improve through put and memory.
-Enable REUSE_PORT on the ports CoreDNS opens on *nix.
+This is a big release that spans almost 6 weeks of development, slightly longer than normal. You may also have noticed that CoreDNS *wasn't* made the default in Kubernetes 1.1.3 due to increased memory used compared to kube-dns. This release contains a fix for that.
+
+The underlying DNS library has seen multiple updates to improve throughput and memory and we have enabled REUSE_PORT on the ports CoreDNS opens on *nix.
 
 # Plugins
 
-* [*federation*](/plugins/federation) return a correct answer (SERVFAIL) ff availability-zone or region labels are missing from a node.
+* [*federation*](/plugins/federation) return a correct answer (SERVFAIL) if availability-zone or region labels are missing from a node.
 * [*route53*](/plugins/route53)
     * refactor add-on to support batch querying of Route 53 along with all AWS record types (including `CNAME`).
     * add support for zones with overlapping domains (split config)
