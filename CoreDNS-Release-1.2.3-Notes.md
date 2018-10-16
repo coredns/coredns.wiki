@@ -19,3 +19,24 @@ The underlying DNS library has seen multiple updates to improve throughput and m
     * support for using a `kubeconfig` file, including various auth providers (Azure not supported due to a compilation issue with that code).
 * [*reload*](/plugin/reload) allows the reload interval to be configured.
 * [*forward*](/plugin/forward) fix a crash when health checking is enabled in some circumstances.
+
+The following people have helped make this release:
+Aaron Riekenberg,
+Billie Cleek,
+Brad Beam,
+Can Yucel,
+Chris O'Haver,
+dilyevsky,
+Eugen Kleiner,
+Francois Tur,
+John Belamaric,
+Manuel Alejandro de Brito Fontes,
+Manuel Stocker,
+marqc,
+Miek Gieben,
+Nic Cope,
+Paul G,
+Ruslan Drozhdzh,
+Tom Thorogood,
+Yong Tang,
+Zach Eddy.
