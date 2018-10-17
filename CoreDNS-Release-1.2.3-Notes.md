@@ -7,7 +7,7 @@ The underlying DNS library has seen multiple updates to improve throughput and m
 # Plugins
 
 * [*federation*](/plugins/federation) return a correct answer (SERVFAIL) if availability-zone or region labels are missing from a node.
-* [*route53*](../blob/master/plugins/route53)
+* [*route53*](../tree/master/plugin/route53)
     * refactor add-on to support batch querying of Route 53 along with all AWS record types (including `CNAME`).
     * add support for zones with overlapping domains (split config)
     * minor improvements (`fallthrough`, `upstream` options, AWS credentials file support)
