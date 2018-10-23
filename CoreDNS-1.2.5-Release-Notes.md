@@ -7,7 +7,7 @@ Documentation updates for various plugins.
 ## Plugins
 
 * [*cache*](/plugins/cache) - reset min TTL back to 5 second (instead of 0)
-* [*dnssec*]/plugins/dnssec) - allow ZSK/KSK split as well as CSK
+* [*dnssec*](/plugins/dnssec) - allow ZSK/KSK split as well as CSK
 
 ## Brought to you by
 
