@@ -13,11 +13,19 @@ Documentation updates for various plugins.
 ## Brought to you by
 
 Andrey Meshkov
+
 Chris O'Haver
+
 Francois Tur
+
 Kevin Nisbet
+
 Manuel Stocker
+
 Miek Gieben
+
 Ruslan Drozhdzh
+
 Sandeep Rajan
+
 Yong Tang
