@@ -6,8 +6,9 @@ Documentation updates for various plugins.
 
 ## Plugins
 
-* [*cache*](/plugins/cache) - reset min TTL back to 5 second (instead of 0)
+* [*cache*](/plugins/cache) - reset min TTL default back to 5 second (instead of 0)
 * [*dnssec*](/plugins/dnssec) - allow ZSK/KSK split as well as CSK
+* [*rewrite*](/plugins/rewrite) - answer rewrite is now automatic for _exact_ name rewrites
 
 ## Brought to you by
 
