@@ -1,6 +1,6 @@
 # Core
 
-Nada
+Ignore the error when setting SO_REUSEPORT on a socket; making coredns work on older kernels.
 
 # Plugin
 
