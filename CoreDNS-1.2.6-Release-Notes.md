@@ -11,3 +11,14 @@ Ignore the error when setting SO_REUSEPORT on a socket; this makes CoreDNS work 
 * [*errors*](/plugin/errors) (and *log*) gotten a new option (`consolidate`) to suppress loging.
 * [*hosts*](/plugins/hosts) will now read the `hosts` file without holding a write lock.
 * [*route53*](/plugin/route53) makes the upstream optional.
+
+# Authors
+Carl-Magnus Björkell
+Chris O'Haver
+Dzmitry Razhanski
+Francois Tur
+Jiacheng Xu
+Matthias Lechner
+Miek Gieben
+Ruslan Drozhdzh
+Stuart Nelson
