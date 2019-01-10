@@ -17,5 +17,6 @@ Mostly documentation fixes in various plugins. And a small fix where we stop set
 
 * [*log*](/plugins/log) now allows multiple names to be specified.
 * [*import*](/plugin/import) was added to give it a README.md to make it's documentation more discover able.
+* [*kubernetes*](/plugin/kubernetes) `TTL` is also applied to negative responses (NXDOMAIN, etc).
 
 # Authors
