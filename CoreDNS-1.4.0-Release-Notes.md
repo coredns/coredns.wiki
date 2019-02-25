@@ -1,3 +1,6 @@
+Our first release after graduating to huhuh level in CNCF!
+
+
 Deprecation notice:
 
 * [*auto*](/plugins/auto) will deprecate **TIMEOUT** and `no_reload` and defaults the use of `reload`. This brings [*file*](/plugins/file) and [*auto*](/plugins/auto) to use the same syntax for reload intervals.
