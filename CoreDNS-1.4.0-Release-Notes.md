@@ -6,7 +6,7 @@ Deprecation notice:
 
 The previous announced deprecations have been enacted. 
 
-Also lots of small polish in error/log message and various clean ups in tests.
+The (unused) gRPC watch functionally was removed.
 
 ## Plugins
 
