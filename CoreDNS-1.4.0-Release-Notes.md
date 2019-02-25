@@ -1,6 +1,8 @@
 Deprecation notice:
 
 * [*auto*](/plugins/auto) will deprecate **TIMEOUT** and `no_reload` and defaults the use of `reload`. This brings [*file*](/plugins/file) and [*auto*](/plugins/auto) to use the same syntax for reload intervals.
+* [*health*](/plugins/health) will revert back to report process level health without plugin status. A new *ready* plugin will make sure plugins have at least completed their startup sequence.
+* The [*proxy*](/plugins/proxy) will be moved to an external repository and as such be deprecated from the default set of plugin; use the [*forward*](/plugins/forward) as a replacement.
 
 The previous announced deprecations have been enacted. 
 
