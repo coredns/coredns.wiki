@@ -6,6 +6,8 @@ Deprecation notice:
 
 The previous announced deprecations have been enacted. 
 
+Also lots of small polish in error/log message and various clean ups in tests.
+
 ## Plugins
 
 Random updates in documentation and fixes in tests and various plugins.
