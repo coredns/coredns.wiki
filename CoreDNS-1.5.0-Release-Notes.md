@@ -7,4 +7,3 @@ Plugins
 * the [*forward*](/plugins/forward) adds dnstap support.
 * the [*trace*](/plugins/trace) saw a bunch of improvements and now allows setting extra tags on a trace.
 * the [*route53*](/plugins/route53) now supports wildcards.
-* [*debug*](/plugin/debug) adds printing memory statistics.
