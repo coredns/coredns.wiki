@@ -4,6 +4,7 @@ Plugins
 
 * a new [*ready*](/plugins/ready) was added that signals a plugin is ready to receive queries. First user is the *kubernetes* plugin.
 * a [*grpc*](/plugins/grpc) was added to implements forwarding gRPC. If you were relying on this in the [*proxy*](/explugins/proxy) plugin you can now use this one.
+* the [*forward*](/plugins/forward) adds dnstap support.
 * the [*trace*](/plugins/trace) saw a bunch of improvements and now allows setting extra tags on a trace.
 * the [*route53*](/plugins/route53) now supports wildcards.
 * [*debug*](/plugin/debug) adds printing memory statistics.
